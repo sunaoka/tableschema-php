@@ -9,7 +9,7 @@ interface DataSourceInterface
 {
     /**
      * @param mixed $dataSource implementation dependant data source (e.g. file name / url)
-     * @param array $options    implementation dependant options
+     * @param object|null $options implementation dependant options
      */
     public function __construct($dataSource, $options);
 
