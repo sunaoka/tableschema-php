@@ -321,7 +321,7 @@ abstract class BaseField
     protected function getLengthForConstraint($val)
     {
         if (is_string($val)) {
-            return strlen($val);
+            return mb_strlen($val);
         } elseif (is_array($val)) {
             return count($val);
         } elseif (is_object($val)) {
